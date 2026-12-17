@@ -23,7 +23,7 @@ Focusing on low-latency infrastructure, distributed systems, applied AI, and rea
 - 🏆 **Forbes B. Wiley Award** (Excellence in Mathematics & Computer Science)
 - 🥇 **BlossomHack 2025 Software Track Winner** (160 participants; Kites)
 - 🥈 **Second Prize** – Ohio Competitive Programming Contest 2026 (45 teams from 5 colleges)
-- 🔧 Open Source: merged CRXJS PR #1244 (Vite 8 entry-point discovery) & OpenSearch PR #6573 (perf-test isolation)
+- 🔧 Open Source: CRXJS, OpenSearch & search2ai
 - 🧑‍💼 Active Member @ **University Programming Council (UPC)** & **Denison Coding Club**
 - 🎧 Live Audio/Visual Systems Specialist @ **Redtech Operations**
 
